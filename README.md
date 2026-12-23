@@ -333,6 +333,7 @@ The machine needs to be prepared. In CI, this is done in `molecule/resources/pre
         - name: robertdebock.epel
 
         - name: geerlingguy.php-versions
+          when: ansible_distribution_release != "bullseye" # already ships php 7.4
         - name: geerlingguy.php
         - name: geerlingguy.php-mysql
         - name: geerlingguy.composer
