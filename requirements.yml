@@ -9,8 +9,10 @@ roles:
   - name: geerlingguy.repo-remi
   - name: geerlingguy.php
   - name: geerlingguy.php-versions
+    version: 6.2.0 # newer ones need ansible 8
   - name: geerlingguy.php-mysql
   - name: geerlingguy.mysql
+    version: 4.3.4 # newer ones need ansible 8
   - name: geerlingguy.composer
 
 # NOTE: list all collections used here (even if included in `ansible`)

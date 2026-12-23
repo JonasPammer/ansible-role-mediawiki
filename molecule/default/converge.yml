@@ -2,6 +2,10 @@
 - name: Converge
   hosts: all
 
+  environment:
+    # MediaWiki 1.39 is end of life, composer blocks its dependencies; remove once a supported release is tested
+    COMPOSER_NO_SECURITY_BLOCKING: "1"
+
   vars:
     mediawiki_extensions:
       special_page:
@@ -15,6 +19,7 @@
         - name: "CodeEditor"
         - name: "CodeMirror"
         - name: "VisualEditor"
+          git_url: "https://gerrit.wikimedia.org/r/mediawiki/extensions/VisualEditor" # mirror has no REL1_39
         - name: "WikiEditor"
 
       parser:
@@ -40,6 +45,7 @@
 
     mediawiki_skins:
       - name: "Timeless"
+        git_url: "https://gerrit.wikimedia.org/r/mediawiki/skins/Timeless" # mirror has no REL1_39
       - name: "Vector"
       - name: "MonoBook"
       - name: "MinervaNeue"
