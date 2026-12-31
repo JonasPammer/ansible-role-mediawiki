@@ -1,19 +1,59 @@
 ---
 roles:
   - name: jonaspammer.bootstrap
+    src: https://github.com/JonasPammer/ansible-role-bootstrap.git
+    scm: git
+    version: "3.0.3+2"
   - name: jonaspammer.core_dependencies
+    src: https://github.com/JonasPammer/ansible-role-core_dependencies.git
+    scm: git
+    version: "1.0.0+2"
   - name: jonaspammer.openssl
+    src: https://github.com/JonasPammer/ansible-role-openssl.git
+    scm: git
+    version: "1.0.0+2"
   - name: jonaspammer.pip
+    src: https://github.com/JonasPammer/ansible-role-pip.git
+    scm: git
+    version: "1.0.4+1"
   - name: jonaspammer.apache2
+    src: https://github.com/JonasPammer/ansible-role-apache2.git
+    scm: git
+    version: "1.0.1+1"
   - name: robertdebock.epel
+    src: https://github.com/robertdebock/ansible-role-epel.git
+    scm: git
+    version: "4.6.0"
   - name: geerlingguy.repo-remi
+    src: https://github.com/geerlingguy/ansible-role-repo-remi.git
+    scm: git
+    version: "2.1.1"
   - name: geerlingguy.php
+    src: https://github.com/geerlingguy/ansible-role-php.git
+    scm: git
+    version: "6.2.1"
   - name: geerlingguy.php-versions
+    src: https://github.com/geerlingguy/ansible-role-php-versions.git
+    scm: git
+    version: "6.2.0" # newer ones need ansible 8
   - name: geerlingguy.php-mysql
+    src: https://github.com/geerlingguy/ansible-role-php-mysql.git
+    scm: git
+    version: "2.1.0"
   - name: geerlingguy.mysql
+    src: https://github.com/geerlingguy/ansible-role-mysql.git
+    scm: git
+    version: "4.3.4" # newer ones need ansible 8
   - name: geerlingguy.composer
+    src: https://github.com/geerlingguy/ansible-role-composer.git
+    scm: git
+    version: "1.9.4"
 
 # NOTE: list all collections used here (even if included in `ansible`)
 collections:
-  - name: community.general
-  - name: community.crypto
+  - name: https://github.com/ansible-collections/community.general.git
+    type: git
+    version: "14.1.0"
+  - name: https://github.com/ansible-collections/community.crypto.git
+    type: git
+    version: "3.7.0"
